@@ -1,0 +1,146 @@
+{
+  "@@locale": "ru",
+  "appTitle": "ЭкоТрекер",
+  "tabHome": "Главная",
+  "tabActions": "Действия",
+  "tabAir": "Воздух",
+  "tabProfile": "Профиль",
+  "onboardTitle": "Маленькие шаги для чистого города",
+  "onboardText": "Записывайте полезные действия, копите баллы и следите за воздухом в городах Казахстана.",
+  "start": "Начать",
+  "signIn": "Войти",
+  "signUp": "Зарегистрироваться",
+  "toSignUp": "Нет аккаунта? Регистрация",
+  "toSignIn": "Уже есть аккаунт? Войти",
+  "email": "Email",
+  "password": "Пароль",
+  "name": "Имя",
+  "signOut": "Выйти",
+  "signOutConfirm": "Выйти из аккаунта?",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "delete": "Удалить",
+  "retry": "Повторить",
+  "fieldRequired": "Заполните поле",
+  "emailInvalid": "Введите корректный email",
+  "passwordShort": "Не менее 6 символов",
+  "errCredentials": "Неверный email или пароль",
+  "errEmailInUse": "Этот email уже зарегистрирован",
+  "errTooMany": "Слишком много попыток. Попробуйте позже",
+  "errNetwork": "Нет соединения. Проверьте интернет",
+  "errPermission": "Нет доступа к данным",
+  "errServer": "Сервер не ответил. Попробуйте ещё раз",
+  "errUnknown": "Что-то пошло не так. Попробуйте ещё раз",
+  "greeting": "Привет, {name}!",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "weekGoal": "Цель недели",
+  "pointsOf": "{points} из {goal} баллов",
+  "@pointsOf": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "level": "Уровень {n}",
+  "@level": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "totalPoints": "Всего баллов",
+  "totalActions": "Действий",
+  "streak": "Дней подряд",
+  "achievements": "Достижения",
+  "achFirst": "Первый шаг",
+  "achFirstDesc": "Записать первое действие",
+  "achTen": "Десятка",
+  "achTenDesc": "Записать 10 действий",
+  "achStreak3": "Разгон",
+  "achStreak3Desc": "3 дня подряд",
+  "achStreak7": "Неделя без пропусков",
+  "achStreak7Desc": "7 дней подряд",
+  "achPoints100": "Сотня",
+  "achPoints100Desc": "Набрать 100 баллов",
+  "achPoints500": "Эко-герой",
+  "achPoints500Desc": "Набрать 500 баллов",
+  "achAll": "Во всех делах",
+  "achAllDesc": "Попробовать все категории",
+  "catTransport": "Транспорт",
+  "catWaste": "Отходы",
+  "catWater": "Вода",
+  "catEnergy": "Энергия",
+  "catFood": "Питание",
+  "catNature": "Природа",
+  "all": "Все",
+  "actionsEmpty": "Пока нет действий. Добавьте первое!",
+  "actionsEmptyFilter": "В этой категории пока пусто",
+  "newAction": "Новое действие",
+  "editAction": "Изменить действие",
+  "actionTitle": "Что сделали",
+  "actionTitleHint": "Например: сдал пластик",
+  "category": "Категория",
+  "quantity": "Количество",
+  "date": "Дата",
+  "note": "Заметка",
+  "pointsPlus": "+{n} баллов",
+  "@pointsPlus": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteConfirm": "Удалить это действие?",
+  "saved": "Сохранено",
+  "deleted": "Удалено",
+  "queued": "Нет связи: данные отправятся позже",
+  "airTitle": "Качество воздуха",
+  "city": "Город",
+  "aqiLabel": "Европейский индекс AQI",
+  "aqiGood": "Хорошо",
+  "aqiFair": "Приемлемо",
+  "aqiModerate": "Средне",
+  "aqiPoor": "Плохо",
+  "aqiVeryPoor": "Очень плохо",
+  "aqiExtreme": "Крайне плохо",
+  "airTipGood": "Отличный день, чтобы пройтись пешком или на велосипеде.",
+  "airTipBad": "Лучше выбрать общественный транспорт вместо машины и сократить время на улице.",
+  "airEmpty": "Для этого города сейчас нет данных",
+  "updatedAt": "Данные на {time}",
+  "@updatedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "airSource": "Источник: Open-Meteo, CAMS",
+  "editProfile": "Редактировать профиль",
+  "about": "О себе",
+  "weekGoalField": "Цель недели, баллов",
+  "goalRange": "Число от 10 до 1000",
+  "settings": "Настройки",
+  "language": "Язык",
+  "theme": "Тема",
+  "themeSystem": "Система",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "notifications": "Уведомления",
+  "notifOn": "Разрешены",
+  "notifOff": "Выключены. Разрешите их в настройках телефона",
+  "notifToken": "Токен устройства",
+  "copied": "Скопировано",
+  "open": "Открыть"
+}
